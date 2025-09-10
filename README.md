@@ -20,7 +20,7 @@ Services:
 Database URL used by backend (note URL-encoded `@`):
 
 ```
-postgresql://postgres:Vpcare%4024x7@db:5432/retreivo
+postgresql://postgres:9894guha@db:5432/retreivo
 ```
 
 ## Migrations
